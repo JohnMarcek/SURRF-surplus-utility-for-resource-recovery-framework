@@ -1,0 +1,32 @@
+# ============================================================
+# SURF LEAD IMPORT TEMPLATE v5.9
+# Complete this header then paste one lead per line below.
+# Lines starting with # are comments — ignored by SURF.
+# ============================================================
+
+# REQUIRED HEADER — fill in both lines exactly as shown
+AUCTION: 2025B Los Angeles
+DATE: 10/21/2025
+
+# DATE FORMATS ACCEPTED — any of these work:
+#   10/21/2025   (MM/DD/YYYY — preferred)
+#   10-21-2025   (MM-DD-YYYY)
+#   10212025     (MMDDYYYY — no separators)
+#   2025-10-21   (ISO — also accepted)
+
+# REQUIRED FORMAT — one lead per line:
+# APN | ITEM | PURCHASE_PRICE | EXCESS_PROCEEDS
+#
+# Examples:
+# 3001-012-025 | 1701 | 625000.00 | 443307.95
+# 3004-005-006 | 1706 | 380000.00 | 221693.44
+#
+# Notes:
+# - APN: use the format printed on the county surplus list
+# - ITEM: item number from the auction list (or leave blank)
+# - PURCHASE_PRICE: winning bid at auction
+# - EXCESS_PROCEEDS: surplus amount after taxes and liens
+# - Any lead with EXCESS_PROCEEDS of 0 or less is automatically removed
+# ============================================================
+
+
