@@ -1,70 +1,130 @@
-# SURRF 8.0.0
+SURRF — Surplus Utility for Resource Recovery Framework
+A modern, modular interface for organizing and managing surplus‑fund recovery workflows.
 
-**Surplus Funds Recovery & Research Framework**
-*27-Source Agentic Lead Intelligence Engine*
+This repository contains the public, sanitized UI and architectural components of SURRF.
+All proprietary logic, workflow engines, automation pipelines, and claim‑processing systems have been intentionally excluded.
 
----
+About SURRF
+SURRF (Surplus Utility for Resource Recovery Framework) is a platform designed to help agents, researchers, and recovery specialists manage surplus‑fund cases more efficiently. The full system includes automated data gathering, enrichment, workflow guidance, and packet generation — but those internal systems are not part of this public repository.
 
-## Current Version
+This repo focuses exclusively on:
 
-**SURRF 8.0.0** — Released 2026-05-22
+UI components
 
-### What changed from v7.0.0-opus to v8.0.0
+Layout structure
 
-1. **SURF_Master_Workflows.json restored** — 20 California county workflows now load correctly from `src/lib/`. Previously missing, causing all county-specific data (filing deadlines, required documents, recorder/assessor offices, surplus URLs) to return "Not Verified."
+Visual workflow panels
 
-2. **Full source and UI audit completed** — All 27 pipeline sources mapped, verified, and documented. UI field gaps identified and catalogued. See `SURRF_SOURCE_UI_AUDIT.md`.
+Public configuration files
 
-3. **Build checklist created** — Incremental improvement plan (8.0.1 through 8.0.10) documented in `SURRF_8_TODO.md`.
+Non‑sensitive documentation
 
----
+What This Repository Includes
+This public repo contains:
 
-## Architecture
+✔ UI Components
+Modular React/Next.js components used to build the SURRF interface, including:
 
-### Engine (DO NOT MODIFY)
-- `src/lib/skipTrace.ts` — Sources 1-15 (skip trace)
-- `src/lib/leadEnrichment.ts` — Sources 16-27 (enrichment + scoring + outreach + lifecycle)
-- `src/engine/*` — Case evaluation, classification, county compliance
-- `generate_packet.js` — Claim packet PDF generation
+Case cards
 
-### UI
-- `src/pages/index.tsx` — Main workspace (5,045 lines)
-- `src/components/*` — Modular panels
+Intake panels
 
-### Data
-- `src/lib/SURF_Master_Workflows.json` — 20 county workflows (for workflowGuidance.ts)
-- `src/engine/workflows/counties/SURF_ALL_20_COUNTIES.json` — Same data (for workflowLoader.ts)
+Lead carousels
 
----
+Status badges
 
-## 27-Source Pipeline Status
+Processing indicators
 
-See `SURRF_SOURCE_UI_AUDIT.md` for full details.
+Audit trail viewer
 
-- **4 confirmed working** (Sources 7, 25, 26, 27 — local logic)
-- **4 confirmed working in live test** (Sources 2, 10, 13, ThatsThem self-resolving)
-- **1 removed** (Source 8 — Voter Registration, no CA data)
-- **18 need live verification** (external sites/APIs)
-- **9 not firing from UI** (Sources 16-24 — enrichment pipeline not wired)
+Universal lead intake UI
 
----
+These components demonstrate the structure and design of the SURRF workspace.
 
-## Known Issues (see SURRF_8_TODO.md for fix plan)
+✔ Public Assets & Styling
+TailwindCSS configuration
 
-1. Primary phone/email showing county TTC data instead of claimant contact
-2. Enrichment pipeline (Sources 16-24) not wired to fire from UI
-3. Missing UI panels for enrichment, lead score details, lifecycle
-4. Reference links mid-page instead of bottom
-5. Golden Box milestones not aligned to acquisition order
-6. Multiple button presses required instead of single Build Case flow
-7. Dead Source 8 code still in skipTrace.ts
+PostCSS configuration
 
----
+Global styles
 
-## Quick Start
+Public templates
 
-```bash
-npm install
+✔ Non‑Sensitive Documentation
+SURRF_8_CHANGELOG.md
+
+SURRF_8_TODO.md
+
+SURRF_SOURCE_UI_AUDIT.md
+
+These documents describe UI gaps, planned improvements, and high‑level architectural notes without exposing proprietary logic.
+
+What This Repository Does NOT Include
+To protect SURRF’s intellectual property, the following are not included:
+
+Claim‑processing logic
+
+Workflow engines
+
+State machines
+
+Automation pipelines
+
+County workflow data
+
+Skip‑trace or enrichment logic
+
+Packet generation systems
+
+Internal scripts
+
+Sensitive configuration files
+
+Backend or engine code
+
+This ensures SURRF’s competitive advantage remains secure.
+
+Tech Stack
+SURRF’s public UI is built with:
+
+Next.js
+
+React
+
+TypeScript
+
+TailwindCSS
+
+Modular component architecture
+
+This structure allows the platform to scale while keeping the interface clean and intuitive.
+
+Vision
+SURRF aims to modernize surplus‑fund recovery through:
+
+Clear, guided workflows
+
+Automated data enrichment
+
+Transparent case management
+
+Efficient claimant intake
+
+Scalable architecture
+
+A unified agent workspace
+
+This public repo reflects the UI foundation of that vision.
+
+License
+This repository contains public UI components only.
+All proprietary logic remains private and protected.
+
+Contact
+For collaboration or professional inquiries:
+
+Founder: John Marcek
+Project: SURRF — Surplus Utility for Resource Recovery Framework
 npm run dev
 ```
 Navigate to http://localhost:3000
